@@ -1,0 +1,10 @@
+import pandas as pd
+df=pd.read_csv(r"C:\Users\HP\Desktop\python\1.csv")
+print(df)
+#option1
+#detect missing values
+print(df.isnull().sum())
+#removes missing values
+df=df.dropna()
+#print all values
+print(df)
